@@ -59,7 +59,7 @@ import java.util.Map;
       boolean deleted = simUserService.deleteUser(id);
         
 
-          f (!deleted) {
+          if (!deleted) {
               
               return ResponseEntity
                    
