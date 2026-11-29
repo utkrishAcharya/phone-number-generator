@@ -17,8 +17,7 @@ import java.util.Optional;
 @RequestMapping("/api/simusers")
 public class SimUserController {
 
-    
-private final SimUserService simUserService;
+    private final SimUserService simUserService;
 
     @Autowired
     public SimUserController(SimUserService simUserService) {
