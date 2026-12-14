@@ -25,7 +25,7 @@ private final JwtUtil jwtUtil;
                                     HttpServletResponse response,
 
                                     
-                                    FilterChain chain) throws IOException, jakarta.servlet.ServletException {
+                                FilterChain chain) throws IOException, jakarta.servlet.ServletException {
         
          String authHeader = request.getHeader("Authorization");
         
