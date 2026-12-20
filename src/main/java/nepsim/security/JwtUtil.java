@@ -36,6 +36,7 @@ public JwtUtil() {
                 .compact();
         
              }
+    
      /**
      * Extract subject (username/first name) from the token
      */
