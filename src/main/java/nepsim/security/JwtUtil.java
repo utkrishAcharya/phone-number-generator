@@ -37,8 +37,7 @@ public JwtUtil() {
         
              }
     
-
-    /**
+ /**
      * Extract subject (username/first name) from the token
      */
     public String extractUsername(String token) {
