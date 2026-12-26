@@ -18,8 +18,7 @@ import java.util.Map;
     public AdminController(SimUserService simUserService) {
         
         this.simUserService = simUserService;
-        
-        
+                
 }
         
      // Get all users (admin only)
